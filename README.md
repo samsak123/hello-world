@@ -29,5 +29,6 @@ git push -u origin readme-edits
 
 ## References
 
+- [Git and GitHub study notes](docs/git-notes.md)
 - [Pro Git](https://git-scm.com/book/en/v2)
 - [GitHub Docs](https://docs.github.com/)

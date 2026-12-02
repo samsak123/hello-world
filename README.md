@@ -24,8 +24,8 @@ git push -u origin readme-edits
 
 - [x] Create the repository.
 - [x] Create a topic branch.
-- [ ] Open and review a pull request.
-- [ ] Merge the branch after review.
+- [x] Open and inspect [pull request #1](https://github.com/samsak123/hello-world/pull/1).
+- [x] Merge the branch after reviewing its changed file.
 
 ## References
 
